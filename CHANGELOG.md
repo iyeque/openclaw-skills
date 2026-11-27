@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-11-27
+
+- Device Control 1.3.2 now lists matching app processes and closes one verified PID only.
+- Replaced name-wide `pkill`/`taskkill /IM /F` behavior with graceful PID-targeted termination.
+- Added mandatory `--confirm yes` for close operations and documented the remaining unsaved-work risk.
+- Corrected the skill description and examples so they no longer claim that name matching closes one exact process.
+
 ## 2026-10-04
 
 - Synced the security-reviewed ClawHub releases into the public portfolio repository.
