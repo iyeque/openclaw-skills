@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-01
+
+- Device Control 1.3.3 removes the Windows/WSL taskkill process-tree option, so close operations target only the confirmed PID and never its descendants.
+- Clarified the skill documentation and examples to describe PID-only graceful termination across Linux, macOS, Windows, and WSL.
+- Added explicit safety language so the complete close behavior is visible to scanners and users.
+
 ## 2026-11-27
 
 - Device Control 1.3.2 now lists matching app processes and closes one verified PID only.

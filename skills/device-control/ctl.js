@@ -94,8 +94,8 @@ async function closeApp(raw, rawPid, rawConfirm) {
     process.kill(targetPid, 'SIGTERM');
     console.log(`Sent graceful termination to ${name} process ${targetPid}.`);
   } else if (platform === 'win32' || platform === 'wsl') {
-    await execFilePromise(isWsl ? taskkillPath : 'taskkill.exe', ['/PID', String(targetPid), '/T']);
-    console.log(`Requested graceful termination of ${name} process ${targetPid}.`);
+    await execFilePromise(isWsl ? taskkillPath : 'taskkill.exe', ['/PID', String(targetPid)]);
+    console.log(`Requested graceful termination of ${name} process ${targetPid}; descendants were not targeted.`);
   } else throw new Error(`Unsupported platform: ${platform}`);
 }
 (async () => {
